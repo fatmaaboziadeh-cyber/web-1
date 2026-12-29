@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تواصل معنا - مطعم المذاق الأصيل</title>
+  <link rel="stylesheet" href="pages.css" />
+  <script src="pages.js" defer></script>
+</head>
+
+<body>
+  <!-- الشريط العلوي -->
+  <header class="topbar">
+    <h1>مطعم المذاق الأصيل</h1>
+
+    <nav class="nav-links">
+      <a href="index.html">الرئيسية</a>
+      <a href="about.html">من نحن</a>
+      <a href="contact.html" class="active">تواصل معنا</a>
+    </nav>
+
+    <button type="button" id="themeToggle" aria-label="تبديل الوضع الليلي"></button>
+  </header>
+
+  <!-- القسم الترحيبي -->
+  <section class="page-hero">
+    <h2>يسعدنا تواصلك معنا</h2>
+    <p>للاستفسارات، الشكاوى، أو طلبات الحفلات والمناسبات الخاصة</p>
+  </section>
+
+  <main class="container">
+    <!-- 1. بطاقات المعلومات -->
+    <section class="info-grid">
+      <div class="info-card">
+        <h3>العنوان</h3>
+        <p>الشارع الرئيسي، وسط المدينة، مبنى 12</p>
+      </div>
+
+      <div class="info-card">
+        <h3>الهاتف</h3>
+        <p dir="ltr">+970 59 000 0000</p>
+      </div>
+
+      <div class="info-card">
+        <h3>البريد الإلكتروني</h3>
+        <p dir="ltr">info@authentic-taste.com</p>
+      </div>
+    </section>
+
+    <!-- 2. النموذج والخريطة وساعات العمل -->
+    <section class="contact-grid">
+      <!-- نموذج أرسل لنا رسالة -->
+      <div class="card">
+        <h3 class="card-title">أرسل لنا رسالة</h3>
+        <form id="contactForm">
+          <div class="form-group">
+            <label for="contactName">الاسم الكامل</label>
+            <input type="text" id="contactName" placeholder="أدخل اسمك" required />
+          </div>
+
+          <div class="form-group">
+            <label for="contactEmail">البريد الإلكتروني</label>
+            <input type="email" id="contactEmail" placeholder="example@mail.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="contactSubject">الموضوع</label>
+            <input type="text" id="contactSubject" placeholder="استفسار عن حجز أو وجبة..." required />
+          </div>
+
+          <div class="form-group">
+            <label for="contactMessage">الرسالة</label>
+            <textarea id="contactMessage" rows="5" placeholder="اكتب رسالتك هنا..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn-submit">إرسال الرسالة</button>
+          <p id="formMessage" class="form-message"></p>
+        </form>
+      </div>
+
+      <!-- الخريطة وساعات العمل -->
+      <div class="card">
+        <h3 class="card-title">موقعنا وساعات العمل</h3>
+        <div class="map-box">
+          <iframe
+            src="https://www.google.com/maps?q=Gaza&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="موقع مطعم المذاق الأصيل على خريطة Google">
+          </iframe>
+        </div>
+
+        <ul class="hours-list">
+          <li>
+            <span>السبت – الأربعاء</span>
+            <strong>11:00 ص – 11:30 م</strong>
+          </li>
+          <li>
+            <span>الخميس</span>
+            <strong>11:00 ص – 12:30 ص</strong>
+          </li>
+          <li>
+            <span>الجمعة</span>
+            <strong>1:30 م – 12:00 ص</strong>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>جميع الحقوق محفوظة &copy; 2026 - مطعم المذاق الأصيل</p>
+  </footer>
+</body>
+
+</html>
